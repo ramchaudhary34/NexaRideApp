@@ -11,7 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "NexaRideApp", "target-membership": [ "NexaRideApp" ] },
+    {
+      "kind": "folder",
+      "path": "NexaRideApp",
+      "target-membership": [
+        "NexaRideApp",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "NexaRideApp",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    },
     { "kind": "folder", "path": "NexaRideAppTests", "target-membership": [ "NexaRideAppTests" ] },
     { "kind": "folder", "path": "NexaRideAppUITests", "target-membership": [ "NexaRideAppUITests" ] },
     {
@@ -38,11 +52,13 @@
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
+        "CODE_SIGN_ENTITLEMENTS": "NexaRideApp/NexaRideApp.entitlements",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "DEVELOPMENT_TEAM": "L6DHYWGDW2",
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "NexaRideApp/Info.plist",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UILaunchScreen_Generation": "YES",
@@ -53,7 +69,7 @@
           "@executable_path/Frameworks",
         ],
         "MARKETING_VERSION": "1.0",
-        "PRODUCT_BUNDLE_IDENTIFIER": "StudentInformation.NexaRideApp",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.NexaRideApp",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
